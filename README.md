@@ -6,7 +6,7 @@
 
 **面向大学公共数理与数学/理工专业同学的「离线 3D 可视化 + 智能学习辅导」轻量化工具**
 
-[![Version](https://img.shields.io/badge/Version-v2.2.1-4f6ef7?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-v2.2.3-4f6ef7?style=flat-square)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-34d399?style=flat-square)](#获取与反馈)
 [![APK Size](https://img.shields.io/badge/APK%20Size-~1.3%20MB-6366f1?style=flat-square)](#核心亮点)
 [![爱发电主页](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E6%94%AF%E6%8C%81%E4%B8%8E%E8%B5%9E%E5%8A%A9-946ce6?style=flat-square)](https://ifdian.net/a/mathmentor)
@@ -82,6 +82,8 @@ MathMentor 的**离线 3D 引擎、15 个内置三维场景、教材书架、错
 
 - **版本动态与更新记录**：见 [CHANGELOG.md](CHANGELOG.md)
 - **正式公开安装包**：官网与本仓库 Releases 通道正在准备中，内测与最新进展请关注 [爱发电主页](https://ifdian.net/a/mathmentor)。
+- **官方 QQ 交流群**：`1127133352`（内测反馈、功能许愿与使用交流）
+- **售后与反馈邮箱**：`1431612431@qq.com`
 - **问题反馈与功能建议**：欢迎直接在本仓库提交 [Issue](https://github.com/TJ1024yjy/mathmentor/issues)（请附上系统版本、软件版本号与复现步骤）。
 
 ---
